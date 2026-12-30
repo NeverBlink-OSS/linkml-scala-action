@@ -5,7 +5,7 @@ import { parse as parseYaml } from "yaml";
 import { resolveFiles } from "./glob.js";
 
 // Kept in sync with the bundled @neverblink/linkml dependency (see package.json).
-const LINKML_VERSION = "0.19.3";
+const LINKML_VERSION = "0.20.0";
 
 // ---------------------------------------------------------------------------
 // Minimal GitHub Actions runtime helpers (no @actions/core dependency).
